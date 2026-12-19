@@ -1,0 +1,2 @@
+# License
+Upon owner's approval for public release, original documentation and original anonymized tables in this repository are offered under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode). Credit NAS Fault Lab and link the original case when reusing the text. Vendor names, logos, linked material, and third-party content are not relicensed. No original vendor logs, external scripts, software, or binaries are included. This local pre-release copy is not authorization to publish.
